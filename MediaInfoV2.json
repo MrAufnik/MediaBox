@@ -63,7 +63,7 @@
 
   "12": {
     "name": "קשת 12",
-    "epg": "yes/Keshet-HD",
+    "epg": "mediabox/Keshet",
     "image": "keshet",
     "show": true,
     "source": "MAKO",
@@ -97,7 +97,7 @@
 
    "13": {
     "name": "רשת 13",
-    "epg": "yes/Reshet-HD",
+    "epg": "mediabox/Reshet",
     "image": "tv13",
     "show": true,
     "stream": [
@@ -122,7 +122,7 @@
 
   "14": {
     "name": "עכשיו 14",
-    "epg": "yes/Channel-14-HD",
+    "epg": "mediabox/Channel-14",
     "image": "tv14",
     "show": true,
     "stream": [
@@ -146,7 +146,7 @@
 
   "10": {
     "name": "כלכלה 10",
-    "epg": "yes/Economics-10",
+    "epg": "mediabox/Economics-10",
     "image": "ch10",
     "show": true,
     "stream": [
@@ -159,7 +159,7 @@
 
   "23": {
     "name": "חינוכית",
-    "epg": "yes/Kan-Educational",
+    "epg": "mediabox/Kan-Educational",
     "image": "tv23",
     "show": true,
     "stream": [
@@ -172,7 +172,7 @@
 
   "24": {
     "name": "מוזיקה 24",
-    "epg": "yes/Music-24",
+    "epg": "mediabox/Music-24",
     "image": "tv24",
     "show": true,
     "source": "MAKO",
@@ -216,7 +216,7 @@
 
   "27": {
     "name": "חדשות i24",
-    "epg": "yes/i24-Hebrew",
+    "epg": "mediabox/i24-Hebrew",
     "image": "i24",
     "show": true,
     "stream": [
@@ -229,7 +229,7 @@
 
   "33": {
     "name": "כאן33 ערבית",
-    "epg": "yes/Makan",
+    "epg": "mediabox/Makan",
     "image": "makan",
     "show": true,
     "stream": [
@@ -268,7 +268,7 @@
 
   "99": {
     "name": "99-כנסת",
-    "epg": "99",
+    "epg": "yes/kneset-99",
     "image": "knesset",
     "show": true,
     "stream": [
