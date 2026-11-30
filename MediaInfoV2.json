@@ -159,7 +159,7 @@
 
   "23": {
     "name": "חינוכית",
-    "epg": "mediabox/Kan-Educational",
+    "epg": "mediabox/Kan Educational",
     "image": "tv23",
     "show": true,
     "stream": [
