@@ -190,7 +190,7 @@
 
   "16": {
     "name": "ערוץ 16",
-    "epg": "cellcom/5415",
+    "epg": "mediabox/Channel 16",
     "image": "ch16",
     "show": true,
     "stream": [
@@ -203,7 +203,7 @@
 
   "26": {
     "name": "האח הגדול",
-    "epg": "yes/Big-Brother-HD",
+    "epg": "mediabox/Big Brother",
     "image": "bb",
     "show": false,
     "stream": [
@@ -255,7 +255,7 @@
 
   "97": {
     "name": "הידברות",
-    "epg": "yes/Hidabroot",
+    "epg": "mediabox/Hidabroot",
     "image": "hidabroot",
     "show": true,
     "stream": [
@@ -268,7 +268,7 @@
 
   "99": {
     "name": "99-כנסת",
-    "epg": "yes/kneset-99",
+    "epg": "mediabox/Knesset",
     "image": "knesset",
     "show": true,
     "stream": [
@@ -281,7 +281,7 @@
 
   "09": {
     "name": "9 רוסית",
-    "epg": "yes/Israel-Plus-(9)",
+    "epg": "mediabox/Israel-Plus-9",
     "image": "tv9",
     "show": true,
     "stream": [
@@ -294,7 +294,7 @@
 
   "05": {
     "name": "ספורט 5",
-    "epg": "yes/Sport-5-HD-(55)",
+    "epg": "mediabox/Sport-5-HD-(55)",
     "image": "sport5",
     "show": true,
     "stream": [
