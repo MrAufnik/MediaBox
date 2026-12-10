@@ -967,14 +967,6 @@
       "image": "https://radio.coolsite.co.il/images/small/96.jpg",
       "enabled": true
     },
-    {
-      "tag": "coolsite-97",
-      "epg": "coolsite-97",
-      "name": "WNYC Operavore",
-      "description": "Operavore היא תחנת רדיו אינטרנטית מבית WQXR בניו יורק, המוקדשת למוזיקת אופרה ומשדרת 24 שעות ביממה. התחנה מציעה אריות וקטעי אופרה ממיטב היצירות, בביצוע זמרים והרכבים מרחבי העולם.",
-      "stream": "http://opera-stream.wqxr.org/operavore.aac",
-      "image": "https://radio.coolsite.co.il/images/small/97.jpg",
-      "enabled": true
-    }
+    
   ]
 }
