@@ -1,1 +1,1 @@
-MediaBoxIL free application for watching TV show use traktv 
+MediaBoxIL free application for watching TV show MediaBoxIL uses Trakt
