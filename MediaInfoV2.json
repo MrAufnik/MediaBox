@@ -2,13 +2,13 @@
   "update" :{
   "servers" :{
   "drop" : {
-  "dropVersion": "2.0.1",
+  "dropVersion": "2.0.0",
   "file"  : "aHR0cHM6Ly90aW55LmNjL21ib3hpbA==",
   "file2" : "aHR0cHM6Ly9iaXQubHkvMmtzWmV6TA=="
   }
   ,
   "telegram" :{
-  "telegramVersion" : "2.0.1",
+  "telegramVersion" : "2.0.0",
   "file" : "47",
   "main" : ""
  
