@@ -64,10 +64,10 @@ function render(){let q=$('search').value.toLowerCase(),raw=$('keywords').value.
 function makeReport(errors,warns,play,net,crash,top,severe){let out=['MEDIABOX LOG ANALYSIS','Lines: '+events.length,'Errors/Fatal: '+errors+' | Warnings: '+warns+' | Playback: '+play+' | Network: '+net+' | Crashes/ANR: '+crash,'Categories: '+top.map(x=>x[0]+'='+x[1]).join(', '),'','FIRST ERROR / FATAL EVENTS:'];events.filter(e=>e.level==='ERROR'||e.level==='FATAL'||e.crash).slice(0,30).forEach(e=>out.push('#'+e.n+' ['+e.time+'] '+e.level+' '+e.tag+' | '+e.line));out.push('','NOTE: Automated classification is heuristic; verify against surrounding log context.');$('report').value=out.join('\n')}
 $('analyze').onclick=analyze;$('search').oninput=render;$('keywords').oninput=render;$('regexMode').onchange=render;$('keywordMode').onchange=render;$('level').onchange=render;$('category').onchange=render;
 const topicPatterns={
-player:'ExoPlayer|Media3|Playback|PlayerError|PlaybackException|PlaybackFragment|BasePlaybackFragment|STALL|TRACKS_CHANGED|LoadControl|Renderer|STATE_BUFFERING|STATE_READY|STATE_ENDED|VideoRenderer|AudioRenderer',
-telegram:'TG_AVI_DIAG|TG_MEDIA|Telegram|TDLib|TDLIB|FILE_ID|fileId|file_id|FILEDOWNLOAD|TelegramDataSource|TelegramMedia|offset=|requestedLength|FIRST_FETCH|MOVI_CHUNK|AVI',
-http:'HTTP|OkHttp|HttpURLConnection|Cronet|Socket|DNS|SSL|TLS|TIMEOUT|ConnectException|UnknownHost|Connection reset|CLEARTEXT|responseCode|statusCode|\\b4[0-9]{2}\\b|\\b5[0-9]{2}\\b',
-codec:'MediaCodec|Codec|Decoder|Encoder|MPEG|MP3|MP4V|mp4v-es|H\\.264|AVC|H\\.265|HEVC|AAC|audio/mpeg|video/|audio/|UnsupportedFormat|DecoderInitializationException|NO_SUPPORTED|FORMAT_UNSUPPORTED|AVI|Track'
+player:'STALL|PLAYER_ERROR|BUFFERING|TRACKS_CHANGED|INITIAL_TRACKS|PLAYBACK_STALL|MAIN_STALL|AV_DIAGNOSTICS_STARTED|DROPPED_FRAMES|VIDEO_FIRST_FRAME_RENDERED|VIDEO_RENDERER_ENABLED|VIDEO_RENDERER_DISABLED|isPlaying=|playWhenReady=|PLAYBACK_SUPPRESSED',
+telegram:'TG_AVI_DIAG|TelegramDataSource|TelegramStreamManager|FIRST_FETCH|MOVI_CHUNK|HEADER_SCAN_COMPLETE|AVI_HEADER|AVI_MAIN_HEADER|STRL_CHUNK|HDR_CHUNK|TOP_CHUNK|STREAM listAt=|OPEN fileId=|fileId=|requestedLength=|returned=|offset=',
+http:'HTTP_SOURCE|TorrentHttp|http_status=|ERROR_CODE_IO_BAD_HTTP_STATUS|HTTP [45][0-9][0-9]|ConnectException|SocketTimeoutException|UnknownHostException|SSLHandshakeException|CLEARTEXT|Connection reset|Request interrupted|Response too large',
+codec:'VIDEO_CODEC_ERROR|AUDIO_CODEC_ERROR|AUDIO_SINK_ERROR|VIDEO_DECODER_INITIALIZED|AUDIO_DECODER_INITIALIZED|VIDEO_INPUT_FORMAT|AUDIO_INPUT_FORMAT|DecoderInitializationException|MediaCodec|CodecVideoRenderer|OMX\\.|video/avc|video/hevc|audio/mpeg|mp4v|avc1|hvc1|hev1|AAC|MPEG|RIFF|AVI |AVI_MAIN_HEADER|STRF_RAW|wFormatTag='
 };
 document.querySelectorAll('[data-topic]').forEach(btn=>btn.onclick=()=>{
  const topic=btn.dataset.topic;
