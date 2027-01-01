@@ -25,6 +25,7 @@ table{width:100%;border-collapse:collapse;font-size:13px}th,td{border-bottom:1px
 </section>
 <section class="panel" id="summary" hidden>
 <div class="sectiontitle"><h2>תמונת מצב</h2><span id="linecount" class="tag"></span></div>
+<div><b>פרטי מכשיר וסביבת ריצה <span class="hint">(מתוך הלוג בלבד)</span></b><div id="deviceInfo" class="device-grid"></div></div>
 <div class="stats" style="margin-top:12px">
 <div class="stat"><b id="s-errors" class="red">0</b><span>שגיאות / חריגות</span></div>
 <div class="stat"><b id="s-warns" class="yellow">0</b><span>אזהרות</span></div>
@@ -61,7 +62,7 @@ $('insights').innerHTML='<b>רכיבים בולטים:</b> '+top.map(([k,v])=>'<
 render();const device=extractDeviceInfo(text);renderDeviceInfo(device);makeReport(errors,warns,play,net,crash,top,severe,device)}
 function extractDeviceInfo(text){
  const first=(patterns)=>{for(const re of patterns){const m=text.match(re);if(m&&m[1])return m[1].trim()}return 'לא מופיע בלוג'};
- const mem=(key)=>{const m=text.match(new RegExp('^'+key+':\\\\s*(\\\\d+)\\\\s*kB','im'));return m?Math.round(Number(m[1])/1024)+' MB':'לא מופיע בלוג'};
+ const mem=(key)=>{const m=text.match(new RegExp('^'+key+':\\s*(\\d+)\\s*kB','im'));return m?Math.round(Number(m[1])/1024)+' MB':'לא מופיע בלוג'};
  return {
   'יצרן':first([/\\bmanufacturer[=:]\\s*([^\\s,]+)/i,/\\bbrand[=:]\\s*([^\\s,]+)/i,/ro\\.product\\.manufacturer\\s*[=:]\\s*([^\\s]+)/i]),
   'דגם':first([/\\bmodel[=:]\\s*([^\\s,]+)/i,/ro\\.product\\.model\\s*[=:]\\s*([^\\s]+)/i]),
